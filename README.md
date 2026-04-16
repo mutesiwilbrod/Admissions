@@ -1,2 +1,1 @@
 # Admissions
-Metropolitan International University
